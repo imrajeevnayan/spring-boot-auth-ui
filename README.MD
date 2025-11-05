@@ -25,8 +25,8 @@ A minimal demonstration of:
 
 1. Clone the repo  
    ```bash
-   git clone https://github.com/YOUR_USERNAME/secure-app.git
-   cd secure-app
+   git clone https://github.com/imrajeevnayan/spring-boot-auth-ui.git
+   cd spring-boot-auth-ui
    ```
 
 2. Run
